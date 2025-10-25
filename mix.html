@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mix</title>
+    <style>
+        div{
+            background-color: aqua;
+            height: 300px;
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div></div>
+    <button id="a">Animate</button>
+    <button id="b">Stop</button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.14.1/jquery-ui.min.js" integrity="sha512-MSOo1aY+3pXCOCdGAYoBZ6YGI0aragoQsg1mKKBHXCYPIWxamwOE7Drh+N5CPgGI5SA9IEKJiPjdfqWFWmZtRA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script>
+        $(document).ready(function(){
+            // $("#a").click(function(){
+            //     $("div").animate({marginLeft : "300px"},1000)
+            //     $("div").animate({marginTop : "300px"},1000)
+            //     $("div").animate({backgroundColor : "blue"},1000)
+            //     $("div").animate({borderRadius : "50%"},1000)
+            // })
+            // $("#b").click(function(){
+            //     $("div").stop()
+            // })
+            // $("div").mouseenter(function(){
+            //     $("div").css("background", "orange")
+            // })
+            //  $("div").mouseleave(function(){
+            //     $("div").css("background", "blue")
+            // })
+             $("div").hover(function(){
+                $("div").css("background", "orange")
+            },(function(){
+                $("div").css("background", "blue")
+            }))
+        })
+    </script>
+</body>
+</html>

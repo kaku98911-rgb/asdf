@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive 3 Product Cards</title>
+    <style>
+        /* Reset and basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* Products Container - Grid Layout for 3 Cards */
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px; /* Space between cards */
+    max-width: 1000px; /* Optional: Limit overall width */
+    margin: 0 auto; /* Center the grid */
+    justify-items: center;
+}
+
+/* Product Card Container */
+.product-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 100%;
+    max-width: 300px;
+    transition: all 0.3s ease; /* Smooth transition for all hover effects */
+    cursor: pointer;
+}
+
+/* Hover effects on the entire card */
+.product-card:hover {
+    transform: translateY(-5px) scale(1.02); /* Lift and slight scale */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15); /* Deeper shadow */
+}
+
+/* Image Section */
+.card-image {
+    position: relative;
+    overflow: hidden;
+    height: 200px;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease; /* Smooth zoom on hover */
+}
+
+.product-card:hover .card-image img {
+    transform: scale(1.1); /* Zoom in effect */
+}
+
+/* Content Section */
+.card-content {
+    padding: 20px;
+}
+
+.product-title {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.product-card:hover .product-title {
+    color: #007bff; /* Blue tint on hover */
+}
+
+.product-description {
+    color: #666;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+}
+
+.product-price {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #28a745; /* Green for price */
+    margin-bottom: 15px;
+}
+
+/* Add to Cart Button */
+.add-to-cart {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.add-to-cart:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+    transform: translateY(-2px); /* Button lift */
+    box-shadow: 0 4px 8px rgba(0, 123, 255, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .products-container {
+        grid-template-columns: 1fr; /* Stack cards vertically on smaller screens */
+        gap: 15px;
+    }
+    
+    body {
+        padding: 10px;
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="products-container">
+        <!-- Product Card 1 -->
+        <div class="product-card">
+            <div class="card-image">
+                <img src="https://www.romeroferrera.com/cdn/shop/products/osimo-dark_tan-1.jpg?v=1735906778" alt="Awesome Sneakers" width="500px">
+            </div>
+            <div class="card-content">
+                <h2 class="product-title">Awesome Sneakers</h2>
+                <p class="product-description">Comfortable and stylish sneakers perfect for everyday wear. Limited edition!</p>
+                <div class="product-price">$59.99</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product Card 2 -->
+        <div class="product-card">
+            <div class="card-image">
+                <img src="https://m.media-amazon.com/images/I/51FNnHjzhQL._UF1000,1000_QL80_.jpg" alt="Wireless Headphones" width="500px">
+            </div>
+            <div class="card-content">
+                <h2 class="product-title">Wireless Headphones</h2>
+                <p class="product-description">High-quality noise-cancelling headphones with 20-hour battery life. Premium sound!</p>
+                <div class="product-price">$129.99</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product Card 3 -->
+        <div class="product-card">
+            <div class="card-image">
+                <img src="https://www.livemint.com/lm-img/img/2024/02/09/600x338/smartwatch_for_women_under_Rs_2000_1707475710111_1707475734600.jpg" alt="Smart Watch" width="500px">
+            </div>
+            <div class="card-content">
+                <h2 class="product-title">Smart Watch</h2>
+                <p class="product-description">Fitness tracker with heart rate monitor and GPS. Sleek design for all-day wear.</p>
+                <div class="product-price">$199.99</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

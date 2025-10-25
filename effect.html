@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         .div{
+        border: 2px solid rgb(211, 24, 24);
+        height: 200px;
+        width: 300px;
+        background-color: rgb(250, 15, 11);
+    }
+    </style>
+   
+</head>
+<body>
+    <div class="div"></div>
+    <button id="a">fadeOut</button>
+    <button id="b">slideDown</button>
+    <button id="c">fadeToggle</button>
+    <button id="d">fadeTo</button>
+    <button id="e">fadeIn</button>
+    
+    <button id="f">slideUp</button>
+    <button id="g">slideToggle</button>
+    <button id="h">fadeTo</button>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+        $(document).ready(function(){
+            // $("#a").click(function(){
+            //     // $("div").fadeOut(1000)
+            //     //  $("div").slideDown(1000)
+            //     //  $("div").fadeToggle(1000)
+            //      $("div").fadeTo(1000, 0.5)
+            // })
+             
+            // $("#b").click(function(){
+            //     // $("div").fadeIn(1000)
+            //     //  $("div").slideUp(1000)
+            //     //  $("div").slideToggle(1000)
+            //      $("div").fadeTo(1000, 1)
+            // })
+            $("#a").click(function(){
+                $("div").fadeOut(1000)
+                })
+                 $("#b").click(function(){
+                $("div").slideDown(1000)
+                })
+                 $("#c").click(function(){
+                $("div").fadeToggle(1000)
+                })
+                 $("#d").click(function(){
+                $("div").fadeTo(1000, 0.5)
+                $("div").fadeTo(1000, 1)
+                })
+                 $("#e").click(function(){
+                $("div").fadeIn(1000)
+                })
+                 $("#f").click(function(){
+                $("div").slideUp(1000)
+                })
+                 $("#g").click(function(){
+                $("div").slideToggle(1000)
+                })
+                 $("#h").click(function(){
+                $("div").fadeTo(1000, 1)
+                })
+        })
+    
+    </script>
+</body>
+</html>
